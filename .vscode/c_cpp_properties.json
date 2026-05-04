@@ -1,0 +1,15 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/build/default/_deps/libnop-src/include"
+            ],
+            "defines": ["LIBNOP_DISABLE_PARALLEL"],
+            "cppStandard": "c++20",
+            "macFrameworkPath": ["/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"]
+        }
+    ],
+    "version": 4
+}
